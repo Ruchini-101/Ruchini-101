@@ -85,21 +85,6 @@ An ongoing full-stack AI-powered recruitment platform designed to help recruiter
 
 ---
 
-### 🛒 JS Web Store - - E-Commerce Web Application *(Ongoing)*
-A modern e-commerce platform specializing in kitchen products, enabling customers to browse, purchase, and manage orders through an intuitive and responsive web application.
-
-**Key Features:**
-- Secure user authentication
-- Kitchen product catalog with categories
-- Advanced search and filtering
-- Shopping cart and order processing
-- User profile and order history
-- Responsive frontend with modern UI
-
-**Tech Stack:** React, Laravel, MySQL, Laragon
-
----
-
 ### 🧠 MindHeaven – Mental Healthcare Management System
 A web-based mental healthcare platform designed to support undergraduate students through accessible counseling and wellness tools.
 
